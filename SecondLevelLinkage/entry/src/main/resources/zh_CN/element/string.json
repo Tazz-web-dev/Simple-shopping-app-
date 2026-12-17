@@ -1,0 +1,324 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "模块描述"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "二级联动"
+    },
+    {
+      "name": "loading",
+      "value": "加载数据中..."
+    },
+    {
+      "name": "free_price",
+      "value": "免费"
+    },
+    {
+      "name": "price_str",
+      "value": "¥%d"
+    },
+    {
+      "name": "hei_ti_medium",
+      "value": "HarmonyHeiTi-Medium"
+    },
+    {
+      "name": "hei_ti",
+      "value": "HarmonyHeiTi"
+    },
+    {
+      "name": "popular_courses",
+      "value": "热门课程"
+    },
+    {
+      "name": "latest_courses",
+      "value": "最新课程"
+    },
+    {
+      "name": "exciting_activities",
+      "value": "精彩活动"
+    },
+    {
+      "name": "developer_said",
+      "value": "开发者说"
+    },
+    {
+      "name": "backend_development",
+      "value": "后端开发"
+    },
+    {
+      "name": "mobile_development",
+      "value": "移动开发"
+    },
+    {
+      "name": "front_end_development",
+      "value": "前端开发"
+    },
+    {
+      "name": "popular_courses_text1",
+      "value": "应用市场介绍"
+    },
+    {
+      "name": "popular_courses_text2",
+      "value": "上架流程"
+    },
+    {
+      "name": "popular_courses_text3",
+      "value": "应用出海"
+    },
+    {
+      "name": "popular_courses_text4",
+      "value": "审核政策"
+    },
+    {
+      "name": "popular_courses_text5",
+      "value": "CaaS Kit - HMS Core精品实战课"
+    },
+    {
+      "name": "popular_courses_text6",
+      "value": "机器学习在图像分割场景中的应用"
+    },
+    {
+      "name": "popular_courses_text7",
+      "value": "一分钟了解华为应用内支付服务"
+    },
+    {
+      "name": "popular_courses_text8",
+      "value": "一分钟了解华为位置服务"
+    },
+    {
+      "name": "add_to_cart",
+      "value": "加入"
+    },
+    {
+      "name": "added_to_cart",
+      "value": "已加入购物车"
+    },
+    {
+      "name": "cart",
+      "value": "购物车"
+    },
+    {
+      "name": "view_cart",
+      "value": "查看购物车"
+    },
+    {
+      "name": "checkout",
+      "value": "结算"
+    },
+    {
+      "name": "total",
+      "value": "合计"
+    },
+    {
+      "name": "empty_cart",
+      "value": "购物车是空的"
+    },
+    {
+      "name": "place_order",
+      "value": "提交订单"
+    },
+    {
+      "name": "order_placed",
+      "value": "订单已提交，谢谢！"
+    },
+    {
+      "name": "back",
+      "value": "返回"
+    },
+    {
+      "name": "delivery_details",
+      "value": "收货信息"
+    },
+    {
+      "name": "your_name",
+      "value": "姓名"
+    },
+    {
+      "name": "address",
+      "value": "收货地址"
+    },
+    {
+      "name": "items_count",
+      "value": "%d 件商品"
+    },
+    {
+      "name": "search_hint",
+      "value": "搜索商品"
+    },
+    {
+      "name": "orders",
+      "value": "订单"
+    },
+    {
+      "name": "addresses",
+      "value": "地址"
+    },
+    {
+      "name": "my_orders",
+      "value": "我的订单"
+    },
+    {
+      "name": "my_addresses",
+      "value": "我的地址"
+    },
+    {
+      "name": "no_orders",
+      "value": "暂无订单"
+    },
+    {
+      "name": "no_results",
+      "value": "没有找到商品"
+    },
+    {
+      "name": "product_details",
+      "value": "商品详情"
+    },
+    {
+      "name": "description",
+      "value": "商品介绍"
+    },
+    {
+      "name": "specifications",
+      "value": "规格参数"
+    },
+    {
+      "name": "in_stock",
+      "value": "库存 %d 件"
+    },
+    {
+      "name": "out_of_stock",
+      "value": "已售罄"
+    },
+    {
+      "name": "rating_text",
+      "value": "★ %s  （%d 条评价）"
+    },
+    {
+      "name": "quantity",
+      "value": "数量"
+    },
+    {
+      "name": "buy_now",
+      "value": "立即购买"
+    },
+    {
+      "name": "max_stock",
+      "value": "库存仅剩 %d 件"
+    },
+    {
+      "name": "subtotal",
+      "value": "商品小计"
+    },
+    {
+      "name": "shipping",
+      "value": "运费"
+    },
+    {
+      "name": "free_ship_hint",
+      "value": "再买 ¥%d 即可免运费"
+    },
+    {
+      "name": "add_address",
+      "value": "添加收货地址"
+    },
+    {
+      "name": "edit_address",
+      "value": "编辑地址"
+    },
+    {
+      "name": "new_address",
+      "value": "新增地址"
+    },
+    {
+      "name": "delete",
+      "value": "删除"
+    },
+    {
+      "name": "edit",
+      "value": "编辑"
+    },
+    {
+      "name": "save",
+      "value": "保存"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "set_default",
+      "value": "设为默认地址"
+    },
+    {
+      "name": "default_tag",
+      "value": "默认"
+    },
+    {
+      "name": "receiver_name",
+      "value": "收货人姓名"
+    },
+    {
+      "name": "phone",
+      "value": "手机号码"
+    },
+    {
+      "name": "address_detail",
+      "value": "详细地址"
+    },
+    {
+      "name": "no_address",
+      "value": "请先添加收货地址"
+    },
+    {
+      "name": "delivery_address",
+      "value": "收货地址"
+    },
+    {
+      "name": "change",
+      "value": "更换"
+    },
+    {
+      "name": "fill_all",
+      "value": "请填写姓名、有效手机号和地址"
+    },
+    {
+      "name": "payment_note",
+      "value": "支付方式：货到付款"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "商城卡片"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "桌面服务卡片"
+    },
+    {
+      "name": "widget_display_name",
+      "value": "今日特惠"
+    },
+    {
+      "name": "widget_desc",
+      "value": "查看今日推荐商品，一键打开"
+    },
+    {
+      "name": "widget_today_deal",
+      "value": "今日特惠"
+    },
+    {
+      "name": "widget_open",
+      "value": "点击查看 ›"
+    },
+    {
+      "name": "no_description",
+      "value": "暂无商品介绍"
+    }
+  ]
+}

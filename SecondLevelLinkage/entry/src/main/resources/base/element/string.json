@@ -1,0 +1,324 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Two Level Link"
+    },
+    {
+      "name": "loading",
+      "value": "loading..."
+    },
+    {
+      "name": "free_price",
+      "value": "Free"
+    },
+    {
+      "name": "price_str",
+      "value": "¥%d"
+    },
+    {
+      "name": "hei_ti_medium",
+      "value": "HarmonyHeiTi-Medium"
+    },
+    {
+      "name": "hei_ti",
+      "value": "HarmonyHeiTi"
+    },
+    {
+      "name": "popular_courses",
+      "value": "Popular Courses"
+    },
+    {
+      "name": "latest_courses",
+      "value": "Latest Courses"
+    },
+    {
+      "name": "exciting_activities",
+      "value": "Exciting Activities"
+    },
+    {
+      "name": "developer_said",
+      "value": "Developer Said"
+    },
+    {
+      "name": "backend_development",
+      "value": "Backend Development"
+    },
+    {
+      "name": "mobile_development",
+      "value": "Mobile Development"
+    },
+    {
+      "name": "front_end_development",
+      "value": "Front End Development"
+    },
+    {
+      "name": "popular_courses_text1",
+      "value": "Introduction to the Application Market"
+    },
+    {
+      "name": "popular_courses_text2",
+      "value": "Listing process"
+    },
+    {
+      "name": "popular_courses_text3",
+      "value": "Apply overseas"
+    },
+    {
+      "name": "popular_courses_text4",
+      "value": "Audit Policy"
+    },
+    {
+      "name": "popular_courses_text5",
+      "value": "CaaS Kit - HMS Core Premium Practical Course"
+    },
+    {
+      "name": "popular_courses_text6",
+      "value": "The Application of Machine Learning in Image Segmentation Scenarios"
+    },
+    {
+      "name": "popular_courses_text7",
+      "value": "One minute understanding of Huawei's in app payment services"
+    },
+    {
+      "name": "popular_courses_text8",
+      "value": "One minute understanding of Huawei location services"
+    },
+    {
+      "name": "add_to_cart",
+      "value": "Add"
+    },
+    {
+      "name": "added_to_cart",
+      "value": "Added to cart"
+    },
+    {
+      "name": "cart",
+      "value": "Your cart"
+    },
+    {
+      "name": "view_cart",
+      "value": "View cart"
+    },
+    {
+      "name": "checkout",
+      "value": "Checkout"
+    },
+    {
+      "name": "total",
+      "value": "Total"
+    },
+    {
+      "name": "empty_cart",
+      "value": "Your cart is empty"
+    },
+    {
+      "name": "place_order",
+      "value": "Place order"
+    },
+    {
+      "name": "order_placed",
+      "value": "Order placed. Thank you!"
+    },
+    {
+      "name": "back",
+      "value": "Back"
+    },
+    {
+      "name": "delivery_details",
+      "value": "Delivery details"
+    },
+    {
+      "name": "your_name",
+      "value": "Your name"
+    },
+    {
+      "name": "address",
+      "value": "Delivery address"
+    },
+    {
+      "name": "items_count",
+      "value": "%d items"
+    },
+    {
+      "name": "search_hint",
+      "value": "Search products"
+    },
+    {
+      "name": "orders",
+      "value": "Orders"
+    },
+    {
+      "name": "addresses",
+      "value": "Addresses"
+    },
+    {
+      "name": "my_orders",
+      "value": "My orders"
+    },
+    {
+      "name": "my_addresses",
+      "value": "My addresses"
+    },
+    {
+      "name": "no_orders",
+      "value": "No orders yet"
+    },
+    {
+      "name": "no_results",
+      "value": "No products found"
+    },
+    {
+      "name": "product_details",
+      "value": "Product details"
+    },
+    {
+      "name": "description",
+      "value": "Description"
+    },
+    {
+      "name": "specifications",
+      "value": "Specifications"
+    },
+    {
+      "name": "in_stock",
+      "value": "%d in stock"
+    },
+    {
+      "name": "out_of_stock",
+      "value": "Out of stock"
+    },
+    {
+      "name": "rating_text",
+      "value": "★ %s  (%d reviews)"
+    },
+    {
+      "name": "quantity",
+      "value": "Quantity"
+    },
+    {
+      "name": "buy_now",
+      "value": "Buy now"
+    },
+    {
+      "name": "max_stock",
+      "value": "Only %d in stock"
+    },
+    {
+      "name": "subtotal",
+      "value": "Subtotal"
+    },
+    {
+      "name": "shipping",
+      "value": "Shipping"
+    },
+    {
+      "name": "free_ship_hint",
+      "value": "Spend ¥%d more for free shipping"
+    },
+    {
+      "name": "add_address",
+      "value": "Add delivery address"
+    },
+    {
+      "name": "edit_address",
+      "value": "Edit address"
+    },
+    {
+      "name": "new_address",
+      "value": "New address"
+    },
+    {
+      "name": "delete",
+      "value": "Delete"
+    },
+    {
+      "name": "edit",
+      "value": "Edit"
+    },
+    {
+      "name": "save",
+      "value": "Save"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "set_default",
+      "value": "Set as default address"
+    },
+    {
+      "name": "default_tag",
+      "value": "Default"
+    },
+    {
+      "name": "receiver_name",
+      "value": "Receiver name"
+    },
+    {
+      "name": "phone",
+      "value": "Phone number"
+    },
+    {
+      "name": "address_detail",
+      "value": "Street, building, city, postcode"
+    },
+    {
+      "name": "no_address",
+      "value": "Please add a delivery address first"
+    },
+    {
+      "name": "delivery_address",
+      "value": "Delivery address"
+    },
+    {
+      "name": "change",
+      "value": "Change"
+    },
+    {
+      "name": "fill_all",
+      "value": "Please fill in name, a valid phone and address"
+    },
+    {
+      "name": "payment_note",
+      "value": "Payment: pay on delivery"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "Shop widget"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "Home-screen widget"
+    },
+    {
+      "name": "widget_display_name",
+      "value": "Today's deal"
+    },
+    {
+      "name": "widget_desc",
+      "value": "See today's featured product and open it with one tap"
+    },
+    {
+      "name": "widget_today_deal",
+      "value": "Today's deal"
+    },
+    {
+      "name": "widget_open",
+      "value": "Tap to view ›"
+    },
+    {
+      "name": "no_description",
+      "value": "No description available"
+    }
+  ]
+}
